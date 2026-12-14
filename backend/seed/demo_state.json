@@ -1,0 +1,406 @@
+{
+  "elderOnline": true,
+  "elderZoneHant": "客廳 · 活動中",
+  "elderZoneHans": "客厅 · 活动中",
+  "nightPrivacyMode": true,
+  "livingRoomCamMask": true,
+  "weChatPushEnabled": true,
+  "activeSongId": "song-dinuhua",
+  "isPlayingSong": false,
+  "activeDanceId": null,
+  "isDancing": false,
+  "lastGestureHant": "伸手 0.8 秒可播放／暫停",
+  "songs": [
+    {
+      "id": "song-dinuhua",
+      "titleHant": "帝女花・香夭",
+      "titleHans": "帝女花・香夭",
+      "artistHant": "任劍輝、白雪仙（公版經典）",
+      "artistHans": "任剑辉、白雪仙（公版经典）",
+      "category": "opera",
+      "durationSec": 238,
+      "bpm": 66,
+      "licenseHant": "公版自錄",
+      "licenseHans": "公版自录",
+      "favorite": true,
+      "melodyPreset": "cantonese"
+    },
+    {
+      "id": "song-wanshui",
+      "titleHant": "萬水千山總是情",
+      "titleHans": "万水千山总是情",
+      "artistHant": "汪明荃・懷舊金曲",
+      "artistHans": "汪明荃・怀旧金曲",
+      "category": "classic",
+      "durationSec": 205,
+      "bpm": 78,
+      "licenseHant": "家屬自選歌單",
+      "licenseHans": "家属自选歌单",
+      "favorite": true,
+      "pushedBy": "阿仔",
+      "pushedMessage": "阿媽，今日涼涼哋，聽下您最鍾意嘅歌～",
+      "pushedAt": "今天 14:20",
+      "melodyPreset": "nostalgia"
+    },
+    {
+      "id": "song-zichai",
+      "titleHant": "紫釵記・劍合釵圓",
+      "titleHans": "紫钗记・剑合钗圆",
+      "artistHant": "本地曲社合作錄音",
+      "artistHans": "本地曲社合作录音",
+      "category": "opera",
+      "durationSec": 260,
+      "bpm": 64,
+      "licenseHant": "曲社授權",
+      "licenseHans": "曲社授权",
+      "favorite": true,
+      "melodyPreset": "cantonese"
+    },
+    {
+      "id": "song-shizishan",
+      "titleHant": "獅子山下",
+      "titleHans": "狮子山下",
+      "artistHant": "羅文・暖心金曲",
+      "artistHans": "罗文・暖心金曲",
+      "category": "classic",
+      "durationSec": 214,
+      "bpm": 72,
+      "licenseHant": "家屬自選歌單",
+      "licenseHans": "家属自选歌单",
+      "melodyPreset": "nostalgia"
+    },
+    {
+      "id": "song-ketu",
+      "titleHant": "客途秋恨（南音）",
+      "titleHans": "客途秋恨（南音）",
+      "artistHant": "澳門傳統南音曲牌",
+      "artistHans": "澳门传统南音曲牌",
+      "category": "opera",
+      "durationSec": 245,
+      "bpm": 60,
+      "licenseHant": "公版曲牌",
+      "licenseHans": "公版曲牌",
+      "melodyPreset": "cantonese"
+    },
+    {
+      "id": "song-paishou",
+      "titleHant": "歡樂拍手健體操",
+      "titleHans": "欢乐拍手健体操",
+      "artistHant": "安在適老律動",
+      "artistHans": "安在适老律动",
+      "category": "dance",
+      "durationSec": 180,
+      "bpm": 76,
+      "licenseHant": "安在自製",
+      "licenseHans": "安在自制",
+      "melodyPreset": "clap"
+    }
+  ],
+  "dances": [
+    {
+      "id": "dance-clap",
+      "titleHant": "歡樂拍手伸展操",
+      "titleHans": "欢乐拍手伸展操",
+      "subtitleHant": "坐喺梳化都跳得 · 舒緩肩頸",
+      "subtitleHans": "坐在沙发也能练 · 舒缓肩颈",
+      "bpm": 74,
+      "posture": "seated",
+      "durationMin": 4,
+      "stepsHant": [
+        "慢慢抬起雙手，吸一口氣～",
+        "左右輕輕擺動，放鬆膊頭",
+        "跟住節拍，輕輕拍兩下手！",
+        "雙手慢慢放落膝頭，好叻呀！"
+      ],
+      "melodyPreset": "clap"
+    },
+    {
+      "id": "dance-taichi",
+      "titleHant": "粵韻太極養生操",
+      "titleHans": "粤韵太极养生操",
+      "subtitleHant": "扶住椅背慢慢推掌 · 活絡氣血",
+      "subtitleHans": "扶椅背缓慢推掌 · 活络气血",
+      "bpm": 62,
+      "posture": "standing",
+      "durationMin": 6,
+      "stepsHant": [
+        "雙腳站穩，腰背挺直好精神",
+        "右手慢慢向前畫個大圓圈",
+        "換左手輕輕托天，慢呼氣",
+        "收勢合掌，飲啖暖水休息下～"
+      ],
+      "melodyPreset": "cantonese"
+    },
+    {
+      "id": "dance-waltz",
+      "titleHant": "萬水千山輕快舞步",
+      "titleHans": "万水千山轻快舞步",
+      "subtitleHant": "客廳開闊區跟著節奏搖擺",
+      "subtitleHans": "客厅开阔区跟随节奏摇摆",
+      "bpm": 82,
+      "posture": "standing",
+      "durationMin": 5,
+      "stepsHant": [
+        "踏左一步，雙手打開似迎風",
+        "踏右一步，嘴角笑一笑～",
+        "輕輕拍手三下，節奏啱啱好",
+        "轉半個圈慢步停定，讚！"
+      ],
+      "melodyPreset": "waltz"
+    }
+  ],
+  "pushedSongQueue": [
+    {
+      "songId": "song-wanshui",
+      "noteHans": "阿妈，今日凉凉地，听下您最钟意嘅歌～",
+      "noteHant": "阿媽，今日涼涼哋，聽下您最鍾意嘅歌～",
+      "time": "今天 14:20",
+      "played": false
+    }
+  ],
+  "alerts": [
+    {
+      "id": "ev-0912",
+      "title": "疑似床边跌倒",
+      "room": "卧室 · 床边",
+      "time": "今天 09:12",
+      "status": "pending",
+      "severity": "high",
+      "confidence": 0.86,
+      "conflictK": 0.04,
+      "summary": "雷达高度骤降 + 地垫冲击一致，本地语音询问 20 秒未回应，已同步通知主联系人。",
+      "voicePromptStatus": "粤语询问 20 秒未回应 · 已进入家属确认",
+      "escalationStage": "primary_family",
+      "criteria": [
+        {
+          "label": "瞬态：姿态水平且伴随冲击",
+          "passed": true
+        },
+        {
+          "label": "区域：地面层，非床/沙发",
+          "passed": true
+        },
+        {
+          "label": "事后稳定：3.4 秒无自主位移",
+          "passed": true
+        }
+      ],
+      "evidence": [
+        {
+          "source": "雷达 60GHz",
+          "reading": "质心高度 1.15 m → 0.21 m，用时 1.7 s",
+          "score": "0.90",
+          "kind": "confirm"
+        },
+        {
+          "source": "骨骼语义",
+          "reading": "躯干倾角 78°，判定倒地姿态",
+          "score": "0.82",
+          "kind": "confirm"
+        },
+        {
+          "source": "床垫阵列",
+          "reading": "FSR 承重 0 kg，可排除在床翻身",
+          "score": "排除在床",
+          "kind": "exclude"
+        },
+        {
+          "source": "压电地垫",
+          "reading": "床边区域冲击峰值 4.6",
+          "score": "0.71",
+          "kind": "confirm"
+        },
+        {
+          "source": "事后静止",
+          "reading": "3.4 秒体动 0.02（低于基线 8%）",
+          "score": "已确认",
+          "kind": "confirm"
+        }
+      ],
+      "poseType": "fall"
+    },
+    {
+      "id": "ev-0214",
+      "title": "卫浴夜间滞留",
+      "room": "卫生间（无镜头雷达区）",
+      "time": "今天 02:14",
+      "status": "resolved_local",
+      "severity": "medium",
+      "confidence": 0.72,
+      "conflictK": 0.08,
+      "summary": "夜间进入卫浴停留达 12 分钟，系统以轻柔粤语确认「婆婆您有冇事？」，母亲语音回应「没事，准备回房」。",
+      "voicePromptStatus": "母亲已口头回应「我没事」· 本地自动降级关闭",
+      "escalationStage": "closed",
+      "criteria": [
+        {
+          "label": "瞬态：未发生骤降冲击",
+          "passed": false
+        },
+        {
+          "label": "区域：卫浴停留超时",
+          "passed": true
+        },
+        {
+          "label": "事后稳定：雷达检测到站立移动",
+          "passed": false
+        }
+      ],
+      "evidence": [
+        {
+          "source": "60GHz 点云",
+          "reading": "高度维持 1.24 m，站立缓行",
+          "score": "0.78",
+          "kind": "confirm"
+        },
+        {
+          "source": "床垫阵列",
+          "reading": "离床第 12 分钟",
+          "score": "辅助确认",
+          "kind": "exclude"
+        },
+        {
+          "source": "语音核实",
+          "reading": "粤语回应「我冇事」，声纹稳健",
+          "score": "已解除",
+          "kind": "exclude"
+        }
+      ],
+      "poseType": "stand"
+    }
+  ],
+  "letters": [
+    {
+      "id": "letter-01",
+      "createdAt": "今天 10:15",
+      "durationSec": 30,
+      "titleHant": "細個時候嘅味道",
+      "titleHans": "小时候的味道",
+      "transcriptHant": "「以前放學返到屋企，聞到媽媽煲湯，就知快有飯開。阿仔你喺外地返工記得飲多啲湯水，唔好成日食外賣呀。」",
+      "transcriptHans": "「以前放学回到家，闻到妈妈煲汤，就知快有饭开。阿仔你在外地上班记得多喝点汤水，别总吃外卖呀。」",
+      "moodTagHant": "溫暖思念",
+      "moodTagHans": "温暖思念",
+      "confirmedByElder": true,
+      "sharedToHant": "阿仔",
+      "sharedToHans": "阿仔（陈先生）",
+      "familyReply": {
+        "senderHans": "阿仔",
+        "senderHant": "阿仔",
+        "textHans": "妈我听完啦，好挂住你煲嘅老火汤！周六一早买靓瘦肉返嚟陪你饮茶。",
+        "textHant": "媽我聽完啦，好掛住你煲嘅老火湯！週六一早買靚瘦肉返嚟陪你飲茶。",
+        "time": "今天 11:02",
+        "durationSec": 12
+      }
+    },
+    {
+      "id": "letter-02",
+      "createdAt": "昨天 19:30",
+      "durationSec": 22,
+      "titleHant": "望廈公園嘅木棉花",
+      "titleHans": "望厦公园的木棉花",
+      "transcriptHant": "「今日落樓散步，見到棵樹開得好靚，同幾個街坊傾咗陣偈，返嚟再跳咗五分鐘拍手操，成個人鬆晒。」",
+      "transcriptHans": "「今天下楼散步，见到树开得很漂亮，和几位街坊聊了会儿天，回来又跳了五分钟拍手操，整个人舒服多了。」",
+      "moodTagHant": "開心舒暢",
+      "moodTagHans": "开心舒畅",
+      "confirmedByElder": true,
+      "sharedToHant": "全家",
+      "sharedToHans": "全家"
+    }
+  ],
+  "moodSummary": {
+    "updatedAt": "更新于今天 18:40 · 基于长者授权分享的摘要",
+    "headlineHans": "本周整体平和愉悦，偶有阴雨天念家情绪",
+    "overviewHans": "本周陈婆婆共主动开启 AI 粤语陪聊 6 次、听粤曲 4 次、跟随客厅拍手伸展操 2 次。周三下雨时曾提到右膝盖轻微酸胀，系统已提醒留意保暖，听完《万水千山总是情》并录制家书后情绪明显转暖。谈及往事时最常提到您小时候放学闻汤香、以及年轻时在氹仔街市买菜的生活片段。",
+    "breakdown": [
+      {
+        "label": "温暖怀旧",
+        "pct": 44,
+        "color": "#0f6ab4"
+      },
+      {
+        "label": "平静惬意",
+        "pct": 34,
+        "color": "#0e9f6e"
+      },
+      {
+        "label": "思念家人",
+        "pct": 14,
+        "color": "#e9a343"
+      },
+      {
+        "label": "身体微恙倾诉",
+        "pct": 8,
+        "color": "#c2740a"
+      }
+    ],
+    "suggestionsHans": [
+      "周末探望可带润燥煲汤食材，回应母亲家书心意",
+      "阴雨天多推送《帝女花》等轻快粤曲，缓解关节闷感",
+      "下周复诊可顺便请医生检查右膝关节"
+    ]
+  },
+  "memories": [
+    {
+      "id": "mem-1",
+      "date": "今天 10:08",
+      "topicHans": "童年老火汤与等放学的傍晚",
+      "moodHans": "温暖怀旧",
+      "moodTone": "warm",
+      "summaryHans": "婆婆聊到清晨天气转凉，回忆起外婆当年用瓦煲煲西洋菜陈肾汤的味道，也想起阿仔小学放学总先冲进厨房揭锅盖的样子。",
+      "quoteHans": "「以前放学返到屋企，闻到妈妈煲汤，就知快有饭开。依家自己煲细煲啲，最想阿仔周末返嚟饮。」",
+      "bookmarked": true
+    },
+    {
+      "id": "mem-2",
+      "date": "周二 15:30",
+      "topicHans": "年轻时在氹仔做车衣女工与听粤剧",
+      "moodHans": "神采奕奕",
+      "moodTone": "calm",
+      "summaryHans": "点播《帝女花》时，婆婆高兴地讲起二十多岁时边踩衣车边用收音机听任剑辉、白雪仙唱戏的往事，还能完整哼出头两句。",
+      "quoteHans": "「以前工场姊妹个个都识唱几句，一放收音机成间屋都好热闹！」"
+    },
+    {
+      "id": "mem-3",
+      "date": "周一 20:15",
+      "topicHans": "雨天右膝微酸与贴心叮嘱",
+      "moodHans": "轻微倾诉",
+      "moodTone": "care",
+      "summaryHans": "睡前对话提到落雨天右膝盖有一点酸痛，但怕子女工作忙没主动打电话说。AI 已在本地提示注意保暖并建议告知家人。",
+      "quoteHans": "「落雨湿气重，膝头哥有啲冤，不过贴咗膏药好啲啦，唔好嘈到阿仔返工。」"
+    }
+  ],
+  "chatMessages": [
+    {
+      "id": "msg-1",
+      "role": "ai",
+      "text": "早晨呀，陳婆婆！琴晚瞓得好唔好呀？見您今朝七點半就起身，精神唔錯喎～",
+      "time": "08:02"
+    },
+    {
+      "id": "msg-2",
+      "role": "elder",
+      "text": "瞓得唔錯，就係膝頭哥有啲痛，想聽下粵曲放鬆下。",
+      "time": "08:03"
+    },
+    {
+      "id": "msg-3",
+      "role": "ai",
+      "text": "辛苦晒呀婆婆，落雨天記得着暖啲條褲。如果一直痛，記得同阿仔講一聲或者問下醫生呀。我依家幫您準備好《帝女花》，或者一陣坐住跳下拍手伸展操都好舒服㗎！",
+      "time": "08:03",
+      "actionCard": {
+        "type": "music",
+        "label": "立即播放《帝女花・香夭》",
+        "payload": "song-dinuhua"
+      }
+    }
+  ],
+  "aiSettings": {
+    "provider": "openai_compat",
+    "apiKey": "",
+    "baseUrl": "https://api.openai.com/v1",
+    "model": "gpt-4o-mini",
+    "voiceReply": true,
+    "elderName": "陳婆婆"
+  },
+  "aiConnectionStatus": "unconfigured",
+  "aiLastError": ""
+}
